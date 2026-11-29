@@ -215,5 +215,5 @@ Notas para la grabación
 
 - Las historias son las del libro y las has vivido tú. Si al grabar te sale contarlas con más detalle real, mejor todavía.
 - Las ideas de Pablo Merino y de Vadim Zeland están explicadas con palabras mías. Conviene nombrarlos como en el guion y poner en la descripción a @soysuprahumano y el libro "Transurfing" de Vadim Zeland.
-- El enlace del capítulo 1 solo se puede decir cuando la página de MailerLite esté funcionando. Si grabas antes, cambia la frase por: "Muy pronto te regalaré el primer capítulo de mi libro; suscríbete para no perdértelo".
+- El enlace del capítulo 1 es https://neox.universiadigital.com/ : ponlo en la descripción del vídeo y en el comentario fijado.
 - Si te pasas de tiempo, lo que mejor se puede recortar es el ejemplo del hotel (clave 3). Si te quedas corto, alarga las historias con detalles reales de cómo lo viviste.
