@@ -44,6 +44,9 @@ Montaje dinámico:
 - Los 3 pasos salen numerados en grande en pantalla, para que se puedan guardar.
 - "Mierda" se dice en la voz. En pantalla y en la descripción se escribe "M*ERDA".
 - Cierre: "MAÑANA · EPISODIO X".
+- Desde el capítulo 2, la frase firma de la serie, dicha en voz y en pantalla tras la identidad: "Tres pasos para transformar lo que viví en paz y realización" (en pantalla: "3 PASOS PARA TRANSFORMAR UN EPISODIO VIVIDO EN UNA VIDA DE PAZ Y REALIZACIÓN").
+- Cada capítulo, un poco más brutal que el anterior en el gancho (cap. 2: "Mi negocio era una puta jaula. Y la llave la tenía yo."; en pantalla P*TA). Palabra clave del cap. 2: PAZ.
+- Montaje en contenido-reels/neox-cuenta/fuente/vida_epN (data_seg.js con bloque "promo" para la frase firma).
 
 Capítulos previstos (historias reales del libro): 1 lo que toleras (café frío, el sí a todo; frase "Perdona, esto no va conmigo"), 2 el despacho desbordado, 3 llegar a casa sin fuerzas (pareja), 4 sobreproteger a la hija, 5 clientes que te arrastran, 6 sentir que lo bueno es para otros, 7 decreto de lo que ya no tolero.
 
