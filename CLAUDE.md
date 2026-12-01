@@ -45,7 +45,7 @@ Serie de TikTok "Cómo transformar tu vida de m*erda" (7 capítulos de 30 s, uno
 | Cap. | Tema | Palabra clave | Estado |
 | --- | --- | --- | --- |
 | 1 | Lo que toleras (café frío) | HOY | Publicado el 30 nov |
-| 2 | El despacho (negocio) | PAZ | Programado el mar 1 dic |
+| 2 | El despacho (negocio) | PAZ | Publicado el 1 dic |
 | 3 | La pareja | LIBRO | Programado el mié 2 dic |
 | 4 | Mi hija (15 años) | CONFÍO | Programado el jue 3 dic |
 | 5 | El cliente que me arrastraba (NEOX en el coche) | ROCA | Programado el vie 4 dic (2 planos) |
@@ -53,5 +53,5 @@ Serie de TikTok "Cómo transformar tu vida de m*erda" (7 capítulos de 30 s, uno
 | 7 | Decreto de lo que ya no tolero | LIBRO | Pendiente |
 
 - Hay una tarea programada que cada mañana a las 8:35 revisa los comentarios de TikTok y deja preparadas las respuestas. Funciona en el chat original, no en uno nuevo.
-- Créditos de ElevenLabs: quedan unos 130.000 a 1 de diciembre. Se renuevan a mediados de mes.
+- Créditos de ElevenLabs: quedan unos 57.000 a 1 de diciembre por la noche (el capítulo 7 gasta unos 38.000). Se renuevan a mediados de mes.
 - Instagram todavía no está conectado en Metricool.
