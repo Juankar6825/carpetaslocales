@@ -48,7 +48,7 @@ Serie de TikTok "Cómo transformar tu vida de m*erda" (7 capítulos de 30 s, uno
 | 2 | El despacho (negocio) | PAZ | Programado el mar 1 dic |
 | 3 | La pareja | LIBRO | Programado el mié 2 dic |
 | 4 | Mi hija (15 años) | CONFÍO | Programado el jue 3 dic |
-| 5 | El cliente que me arrastraba | ROCA | Guion aprobado. Imágenes preparadas en ElevenLabs pero sin lanzar (nodos TEZvZuUJTiQePO9RWTV6, XqKBidMzgzEMrd9yxPCM, IU97NPps9C1nA0fdKpvF y glBYsl6FoDNX0m0UCuaT). Falta la voz. Para el vie 4 dic |
+| 5 | El cliente que me arrastraba (NEOX en el coche) | ROCA | Programado el vie 4 dic (2 planos) |
 | 6 | Sentir que lo bueno es para otros | - | Pendiente |
 | 7 | Decreto de lo que ya no tolero | LIBRO | Pendiente |
 
