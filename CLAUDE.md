@@ -49,7 +49,7 @@ Serie de TikTok "Cómo transformar tu vida de m*erda" (7 capítulos de 30 s, uno
 | 3 | La pareja | LIBRO | Programado el mié 2 dic |
 | 4 | Mi hija (15 años) | CONFÍO | Programado el jue 3 dic |
 | 5 | El cliente que me arrastraba (NEOX en el coche) | ROCA | Programado el vie 4 dic (2 planos) |
-| 6 | Sentir que lo bueno es para otros | - | Pendiente |
+| 6 | Lo bueno era para otros (NEOX en el hotel) | MEREZCO | Programado el sáb 5 dic |
 | 7 | Decreto de lo que ya no tolero | LIBRO | Pendiente |
 
 - Hay una tarea programada que cada mañana a las 8:35 revisa los comentarios de TikTok y deja preparadas las respuestas. Funciona en el chat original, no en uno nuevo.
