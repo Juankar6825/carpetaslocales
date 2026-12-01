@@ -48,6 +48,8 @@ Montaje dinámico:
 - Cada capítulo, un poco más brutal que el anterior en el gancho (cap. 2: "Mi negocio era una puta jaula. Y la llave la tenía yo."; en pantalla P*TA). Palabra clave del cap. 2: PAZ.
 - Montaje en contenido-reels/neox-cuenta/fuente/vida_epN (data_seg.js con bloque "promo" para la frase firma).
 
+Ganchos usados y lo aprendido: cap. 1 "Mi vida era una mierda", cap. 2 "Mi negocio era una puta jaula", cap. 3 "Mi pareja dormía cada noche con un desconocido. Y el desconocido era yo" y cap. 4 "Le resolvía la vida a mi hija. Y así le robaba la suya". Desde el 3, Juankar pidió sorprender sin palabrotas: el gancho funciona con un giro (el culpable soy yo), no con el taco. El estado de cada capítulo está en CLAUDE.md.
+
 Capítulos previstos (historias reales del libro): 1 lo que toleras (café frío, el sí a todo; frase "Perdona, esto no va conmigo"), 2 el despacho desbordado, 3 llegar a casa sin fuerzas (pareja), 4 sobreproteger a la hija, 5 clientes que te arrastran, 6 sentir que lo bueno es para otros, 7 decreto de lo que ya no tolero.
 
 ## Regla de oro: usa solo lo que te pegan
