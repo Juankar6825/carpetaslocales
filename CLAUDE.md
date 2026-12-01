@@ -50,8 +50,9 @@ Serie de TikTok "Cómo transformar tu vida de m*erda" (7 capítulos de 30 s, uno
 | 4 | Mi hija (15 años) | CONFÍO | Programado el jue 3 dic |
 | 5 | El cliente que me arrastraba (NEOX en el coche) | ROCA | Programado el vie 4 dic (2 planos) |
 | 6 | Lo bueno era para otros (NEOX en el hotel) | MEREZCO | Programado el sáb 5 dic |
-| 7 | Mi decreto (salón con mujer e hija, reutiliza planos de 1, 2 y 3) | LIBRO | Programado el dom 6 dic. Fin de la serie |
+| 7 | Mi decreto (salón con mujer e hija, reutiliza planos de 1, 2 y 3) | LIBRO | Programado el dom 6 dic. Fin de la serie. Termina anunciando El Gran Manifestador y la nueva serie |
 
+- Próxima serie de TikTok: "Mirando a lo que me merezco", 7 capítulos, empieza el lunes 7 de diciembre. Anunciada al final del capítulo 7. Guiones pendientes.
 - Hay una tarea programada que cada mañana a las 8:35 revisa los comentarios de TikTok y deja preparadas las respuestas. Funciona en el chat original, no en uno nuevo.
-- Créditos de ElevenLabs: quedan unos 26.000 tras el capítulo 7 (1 de diciembre). Se renuevan a mediados de mes.
+- Créditos de ElevenLabs: quedan unos 15.500 (1 de diciembre, tras rehacer el final del capítulo 7). Se renuevan a mediados de mes.
 - Instagram todavía no está conectado en Metricool.
