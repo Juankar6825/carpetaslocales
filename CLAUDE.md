@@ -50,8 +50,8 @@ Serie de TikTok "Cómo transformar tu vida de m*erda" (7 capítulos de 30 s, uno
 | 4 | Mi hija (15 años) | CONFÍO | Programado el jue 3 dic |
 | 5 | El cliente que me arrastraba (NEOX en el coche) | ROCA | Programado el vie 4 dic (2 planos) |
 | 6 | Lo bueno era para otros (NEOX en el hotel) | MEREZCO | Programado el sáb 5 dic |
-| 7 | Decreto de lo que ya no tolero | LIBRO | Pendiente |
+| 7 | Mi decreto (salón con mujer e hija, reutiliza planos de 1, 2 y 3) | LIBRO | Programado el dom 6 dic. Fin de la serie |
 
 - Hay una tarea programada que cada mañana a las 8:35 revisa los comentarios de TikTok y deja preparadas las respuestas. Funciona en el chat original, no en uno nuevo.
-- Créditos de ElevenLabs: quedan unos 57.000 a 1 de diciembre por la noche (el capítulo 7 gasta unos 38.000). Se renuevan a mediados de mes.
+- Créditos de ElevenLabs: quedan unos 26.000 tras el capítulo 7 (1 de diciembre). Se renuevan a mediados de mes.
 - Instagram todavía no está conectado en Metricool.
