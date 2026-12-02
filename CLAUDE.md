@@ -56,3 +56,4 @@ Serie de TikTok "Cómo transformar tu vida de m*erda" (7 capítulos de 30 s, uno
 - Hay una tarea programada que cada mañana a las 8:35 revisa los comentarios de TikTok y deja preparadas las respuestas. Funciona en el chat original, no en uno nuevo.
 - Créditos de ElevenLabs: quedan unos 15.500 (1 de diciembre, tras rehacer el final del capítulo 7). Se renuevan a mediados de mes.
 - Instagram todavía no está conectado en Metricool.
+- Personaje nuevo: VALENTINA, la mujer de NEOX. Imagen oficial `contenido-reels/neox-cuenta/valentina/valentina_oficial.png` (nodo `spJpJTA3gV6bF0tKUicE`), voz Sofía Lavanda. Detalles en la skill neox-produccion.

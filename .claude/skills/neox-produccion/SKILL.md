@@ -20,7 +20,7 @@ Todo lo aprendido en las sesiones de noviembre y diciembre de 2026. Sigue estos 
 - Voz de NEOX: `yuK1mrCIXjJniP9Yzh7I` ("ARMONIA DIGITAL IA - NEOX"), modelo `eleven_v4`. Voz femenina de la entrevistadora Valeria (pódcast): `SzSUM9aqTucCylaROOmf`.
 - Personajes que ya han salido (mantener el mismo aspecto):
   - Hija de NEOX: 15 años, pelo castaño largo y liso, cazadora vaquera.
-  - Pareja de NEOX: mujer de unos cuarenta y tantos, pelo castaño por los hombros.
+  - Pareja de NEOX: VALENTINA (oficial desde el 2 dic 2026). Mujer de unos 45, pelo muy corto y pegado estilo noventa, castaño muy oscuro, ojos oscuros con ahumado suave, pómulos y mandíbula marcados, media sonrisa pícara, delgada y atlética, elegante y algo misteriosa. Imagen de referencia: nodo `spJpJTA3gV6bF0tKUicE` del flujo (pásalo en connect_from junto con el de NEOX) y copia local `contenido-reels/neox-cuenta/valentina/valentina_oficial.png`. Voz: "Sofía Lavanda" `Kg0OQpD0yK15N6xy83Yo` (muy suave y lenta: probar una frase antes de usarla en diálogo). No describirla como parecida a ninguna persona real. En los capítulos 3, 5 y 7 de la primera serie salió otra mujer genérica (pelo castaño por los hombros).
 - Metricool: blogId `2084290`, zona horaria Europe/Madrid. Hora habitual de publicación: 19:30.
 - Página del regalo (capítulo 1 del libro): https://neox.universiadigital.com/
 - Música de fondo y golpe de sonido: `contenido-reels/neox-cuenta/herramientas/musica_fondo.wav` y `boom.wav`.
