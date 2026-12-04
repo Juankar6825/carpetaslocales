@@ -53,7 +53,7 @@ Serie de TikTok "Cómo transformar tu vida de m*erda" (7 capítulos de 30 s, uno
 | 7 | Mi decreto (salón con mujer e hija, reutiliza planos de 1, 2 y 3) | LIBRO | Programado el dom 6 dic. Fin de la serie. Termina anunciando El Gran Manifestador y la nueva serie |
 
 - Próxima serie de TikTok: "Mirando a lo que me merezco", 7 capítulos, empieza el lunes 7 de diciembre. Anunciada al final del capítulo 7. Guiones pendientes.
-- Hay una tarea programada que cada mañana a las 8:35 revisa los comentarios de TikTok y deja preparadas las respuestas. Funciona en el chat original, no en uno nuevo.
+- Hay una tarea programada que cada mañana a las 8:35 revisa los comentarios de TikTok. Desde el 4 de diciembre contesta sola (Windsor, acción reply_to_comment) a los LIBRO y a las palabras clave, y deja para Juankar las preguntas, las críticas y lo delicado. Funciona en el chat original, no en uno nuevo.
 - Créditos de ElevenLabs: quedan unos 15.500 (1 de diciembre, tras rehacer el final del capítulo 7). Se renuevan a mediados de mes.
 - Instagram todavía no está conectado en Metricool.
 - Personaje nuevo: VALENTINA, la mujer de NEOX. Imagen oficial `contenido-reels/neox-cuenta/valentina/valentina_oficial.png` (nodo `spJpJTA3gV6bF0tKUicE`), voz Sofía Lavanda. Detalles en la skill neox-produccion.
