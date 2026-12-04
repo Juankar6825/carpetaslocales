@@ -38,7 +38,7 @@ Lee esto al empezar cualquier chat de este repositorio.
 - Videoteca NEOX (página con todos los vídeos): https://claude.ai/artifact/ETtxukjmzmJ5xWiTd2jUuP
 - NEOX en YouTube: https://claude.ai/artifact/F9sTtLtmQBLVjLkFVTnZZH
 
-## Estado a 1 de diciembre de 2026
+## Estado a 4 de diciembre de 2026
 
 Serie de TikTok "Cómo transformar tu vida de m*erda" (7 capítulos de 30 s, uno al día a las 19:30):
 
@@ -46,9 +46,9 @@ Serie de TikTok "Cómo transformar tu vida de m*erda" (7 capítulos de 30 s, uno
 | --- | --- | --- | --- |
 | 1 | Lo que toleras (café frío) | HOY | Publicado el 30 nov |
 | 2 | El despacho (negocio) | PAZ | Publicado el 1 dic |
-| 3 | La pareja | LIBRO | Programado el mié 2 dic |
-| 4 | Mi hija (15 años) | CONFÍO | Programado el jue 3 dic |
-| 5 | El cliente que me arrastraba (NEOX en el coche) | ROCA | Programado el vie 4 dic (2 planos) |
+| 3 | La pareja | LIBRO | Publicado el 2 dic |
+| 4 | Mi hija (15 años) | CONFÍO | Publicado el 3 dic |
+| 5 | El cliente que me arrastraba (NEOX en el coche) | ROCA | Publicado el 4 dic (2 planos) |
 | 6 | Lo bueno era para otros (NEOX en el hotel) | MEREZCO | Programado el sáb 5 dic |
 | 7 | Mi decreto (salón con mujer e hija, reutiliza planos de 1, 2 y 3) | LIBRO | Programado el dom 6 dic. Fin de la serie. Termina anunciando El Gran Manifestador y la nueva serie |
 
