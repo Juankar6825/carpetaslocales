@@ -7,7 +7,7 @@ Una experiencia de transformación espiritual completa, con NEOX como protagonis
 
 Objetivo: que la persona desprograme los mecanismos del ego, conecte con su Ser más elevado y manifieste desde un nuevo nivel de conciencia. Que no solo entienda la transformación, sino que la experimente en su propia vida.
 
-Precio: 47 €.
+Precio: 19 € (decidido el 13 de diciembre de 2026; antes 47 €).
 Lanzamiento: sin fecha cerrada. Primero se termina una experiencia de calidad; después, estrategia de contenido para generar expectación antes de abrir ventas.
 
 ## Terminología (decisión del autor)
@@ -46,7 +46,7 @@ Cuatro series:
 2. Mecanismos del ego (entender por qué te pasa).
 3. Ejercicios de rendición (practicar el método).
 4. Transformación de la identidad (el método en la vida real de NEOX).
-Cuando se presente la experiencia de 47 €, la audiencia ya conocerá el método y verá a NEOX como guía de un proceso más profundo.
+Cuando se presente la experiencia de 19 €, la audiencia ya conocerá el método y verá a NEOX como guía de un proceso más profundo.
 
 ## Estructura de cada día de la experiencia (piloto)
 1. Enseñanza de NEOX (texto corto).

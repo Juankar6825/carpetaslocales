@@ -4,7 +4,7 @@ Lee esto al empezar cualquier chat de este repositorio.
 
 ## Quién es quién
 
-- Juankar (con k) es el dueño de Efincas10 y el autor de El Gran Manifestador, un libro que se vende a 47 € y del que se regala el capítulo 1.
+- Juankar (con k) es el dueño de Efincas10 y el autor de El Gran Manifestador, un libro que se vende a 19 € (precio decidido el 13 de diciembre de 2026; antes era 47 €) y del que se regala el capítulo 1.
 - NEOX es el personaje (avatar hecho con IA) con el que Juankar cuenta historias reales de su vida en redes. Cuenta de TikTok: @neoxmanifestador.
 - Idea central: "No manifiestas lo que pides, manifiestas lo que toleras". NEOX habla de cuatro áreas: desarrollo personal, negocio, hijos y pareja.
 - Página del regalo (capítulo 1 a cambio del email): https://neox.universiadigital.com/

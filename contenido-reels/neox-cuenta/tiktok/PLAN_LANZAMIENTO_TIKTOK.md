@@ -22,7 +22,7 @@ Ritmo: 1 vídeo al día durante las dos primeras semanas (TikTok premia la const
 11. Historia real (negocio): Primero ríndete.
 12. Ejercicio de rendición para la resistencia.
 13. Historia real: Fregar cacharros (el SHORT con delantal).
-14. Invitación. "Estoy preparando El Gran Manifestador. Comenta LIBRO y te mando el primer capítulo gratis." Así empezamos a juntar lista antes de abrir la venta de 47 €.
+14. Invitación. "Estoy preparando El Gran Manifestador. Comenta LIBRO y te mando el primer capítulo gratis." Así empezamos a juntar lista antes de abrir la venta de 19 €.
 
 ## Reglas para cada vídeo
 
