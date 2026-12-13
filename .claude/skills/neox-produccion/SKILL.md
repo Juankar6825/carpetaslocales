@@ -68,6 +68,7 @@ Todo lo aprendido en las sesiones de noviembre y diciembre de 2026. Sigue estos 
 - En `comp.sh` pon los tramos donde entran los planos en lugar del avatar: `put v1.mp4 inicio fin arranque`. Normalmente cubren la parte de "lo que me pasaba", segundos 3-9.
 - `python3 sync_check.py avatar.mp4 voz.wav` tiene que dar unos 0,9999 con desfase 0.0. Si no, el avatar no va con la voz: no sigas.
 - `./comp.sh`, luego `node renderavs.js "$PWD" stills 1 4 15 30`. Mira las imágenes de prueba (texto bien colocado, cara visible, planos bien elegidos) y después `node renderavs.js "$PWD" video`.
+- Si Juankar quiere tarjetas animadas (rótulo, pasos con checks, llamada final), usa la skill `neox-animaciones` con `fondo: "transparente"` y `./montar.sh` sobre el vídeo antes de la mezcla.
 - `python3 mezcla.py <tot> "<segundos de los golpes>"` deja `final.mp4` con música, golpes y -14 LUFS.
 
 ### 5. Guardar, enseñar y programar

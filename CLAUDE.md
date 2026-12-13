@@ -26,6 +26,7 @@ Lee esto al empezar cualquier chat de este repositorio.
 - `viral-neox`: estrategia viral, ganchos, serie en curso y cómo estudiar reels de otros.
 - `neox-produccion`: cómo se fabrica un vídeo paso a paso, con todos los datos técnicos (voces, flujo de ElevenLabs, costes, montaje, Metricool).
 - `neox-instagram`: qué cambia al llevar a NEOX a Instagram.
+- `neox-animaciones`: animaciones de tarjetas de cristal (rótulo, tarjeta 3D, pasos con checks, llamada final). Kit en `contenido-reels/neox-cuenta/herramientas/animaciones/`. No gasta créditos.
 
 ## Dónde está cada cosa
 
