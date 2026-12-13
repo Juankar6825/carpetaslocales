@@ -66,10 +66,11 @@ Todas llevan `tipo`, `inicio` y, si quieres que salga antes del final, `fin` (en
 - `pasos`: filas numeradas con icono y check que se marca. Campos:
   - `items: [{icono, texto, etiqueta?}]`. Si una fila lleva `etiqueta`, sale ese texto a la derecha en vez del check.
   - `ritmo` (separación de entrada, por defecto 0,35 s)
-  - `marca` (segundo en que empiezan los checks)
+  - `marca` (segundo en que empiezan los checks) o `marcas: [s1, s2, s3]` (el segundo exacto de cada check, para que coincida con cuando NEOX dice "uno", "dos", "tres")
   - `checks: false` para quitar los checks.
   - Hasta 4 filas caben bien.
-- `llamada`: caja final con brillo. Campos: `arriba`, `texto` (por ejemplo "Comenta *LIBRO*"). Por defecto `y: 1260`.
+- `llamada`: caja final con brillo. Campos: `arriba`, `texto` (por ejemplo "Comenta *LIBRO*") y `tam` (tamaño del texto; baja a 100 si la palabra es larga, como MEREZCO). Por defecto `y: 1260`.
+- `subs`: subtítulos grandes en mayúsculas con borde negro. Campo `items: [[inicio, fin, "texto"], ...]`, sacados de los tiempos de la transcripción, en grupos de 2 a 5 palabras cortados en los puntos y las comas. Por defecto `y: 1180`. Quítalos cuando entre la `llamada`, para que no se repita el texto.
 - `palabra`: texto grande suelto que se enfoca palabra a palabra. Campos: `texto`, `tam` (tamaño, 120 por defecto), `y`.
 - `estado`: línea pequeña con un punto naranja que parpadea ("preparando tu capítulo…"). Campo: `texto`.
 - `destello`: estrella naranja que gira. Campos: `x`, `y`.
