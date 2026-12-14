@@ -53,7 +53,7 @@ Serie de TikTok "Cómo transformar tu vida de m*erda" (7 capítulos de 30 s, uno
 | 6 | Lo bueno era para otros (NEOX en el hotel) | MEREZCO | Programado el sáb 5 dic a las 18:00 |
 | 7 | Mi decreto (salón con mujer e hija, reutiliza planos de 1, 2 y 3) | LIBRO | Programado el dom 6 dic a las 10:00. Fin de la serie. Termina anunciando El Gran Manifestador y la nueva serie |
 
-- Próxima serie de TikTok: "Mirando a lo que me merezco", 7 capítulos. Anunciada al final del capítulo 7 ("el lunes"). Propuesta: empezar el lunes 14 de diciembre, cuando se renuevan los créditos. Guiones pendientes.
+- Serie de TikTok "Mirando a lo que me merezco", 7 capítulos, palabra clave MEREZCO, 30 s a las 19:30. Capítulo 1 "Vivía al revés" (historia real del evento de 200 personas, guion aprobado): voz, imágenes, tiempos y versión previa sin avatar hechos (fuente/merezco_ep1/PLAN.md y tiktok/merezco_ep1_PREVIA_v3.mp4). Faltan avatar y 2 planos. EN PAUSA desde el 14 dic por decisión de Juankar: la suscripción de ElevenLabs quedó con pago pendiente y no se renovaron los créditos (quedan unos 5.600). Retomar cuando él lo diga.
 - El capítulo 7 (el más visto: 49.555 de alcance y 9.211 me gusta) se republica el martes 8 dic a las 19:30 en Metricool (uuid 5937760463680127961).
 - Hay una tarea programada que cada mañana a las 8:35 revisa los comentarios de TikTok. Desde el 4 de diciembre contesta sola (Windsor, acción reply_to_comment) a los LIBRO y a las palabras clave, y deja para Juankar las preguntas, las críticas y lo delicado. Funciona en el chat original, no en uno nuevo.
 - Créditos de ElevenLabs: quedan unos 15.500 (1 de diciembre, tras rehacer el final del capítulo 7). Se renuevan a mediados de mes.
