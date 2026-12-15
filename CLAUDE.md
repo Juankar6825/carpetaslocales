@@ -1,0 +1,61 @@
+# Proyecto NEOX · El Gran Manifestador
+
+Lee esto al empezar cualquier chat de este repositorio.
+
+## Quién es quién
+
+- Juankar (con k) es el dueño de Efincas10 y el autor de El Gran Manifestador, un libro que se vende a 19 € (precio decidido el 13 de diciembre de 2026; antes era 47 €) y del que se regala el capítulo 1.
+- NEOX es el personaje (avatar hecho con IA) con el que Juankar cuenta historias reales de su vida en redes. Cuenta de TikTok: @neoxmanifestador.
+- Idea central: "No manifiestas lo que pides, manifiestas lo que toleras". NEOX habla de cuatro áreas: desarrollo personal, negocio, hijos y pareja.
+- Página del regalo (capítulo 1 a cambio del email): https://neox.universiadigital.com/
+
+## Cómo trabajar con Juankar
+
+- Responde en español de España, cercano y sencillo. Que no suene a IA. Sin negritas en cartas, emails ni textos para publicar.
+- Si falta información importante, pregunta antes. No inventes ni rellenes datos.
+- Enséñale siempre el guion y espera su "ok" antes de generar nada que gaste créditos.
+- Termina con autocrítica: qué mejorarías o de qué no estás seguro.
+- Di "la Divinidad", nunca Dios, y "los Ángeles", nunca Espíritu Santo. Nada de oraciones ni de política.
+- Marca siempre los vídeos como contenido hecho con IA.
+- Hashtags fijos, en este orden: #manifestacion #desarrollopersonal #espiritualidad #leydeatraccion #crecimientopersonal
+- Al final de cada vídeo, una pregunta cerrada con palabra clave (Escribe HOY, Escribe PAZ, Comenta LIBRO...).
+- Las historias del libro solo se actualizan con historias reales que cuente Juankar.
+
+## Skills del proyecto (en .claude/skills)
+
+- `viral-neox`: estrategia viral, ganchos, serie en curso y cómo estudiar reels de otros.
+- `neox-produccion`: cómo se fabrica un vídeo paso a paso, con todos los datos técnicos (voces, flujo de ElevenLabs, costes, montaje, Metricool).
+- `neox-instagram`: qué cambia al llevar a NEOX a Instagram.
+- `neox-animaciones`: animaciones de tarjetas de cristal (rótulo, tarjeta 3D, pasos con checks, llamada final). Kit en `contenido-reels/neox-cuenta/herramientas/animaciones/`. No gasta créditos.
+
+## Dónde está cada cosa
+
+- `contenido-reels/neox-cuenta/tiktok/`: vídeos terminados de TikTok.
+- `contenido-reels/neox-cuenta/fuente/<episodio>/`: fuentes de cada vídeo (imágenes, subtítulos, plantilla y script de montaje).
+- `contenido-reels/neox-cuenta/herramientas/`: el kit de montaje reutilizable. `nuevo_episodio.sh` crea una carpeta de trabajo con todo listo.
+- `contenido-reels/neox-cuenta/avatar/`: voces subidas e imagen de referencia de NEOX (`neox_vertical.png`).
+- `libro/`: material del libro y el PDF del capítulo 1 de regalo.
+- `contenido-reels/youtube/`: guion del vídeo de 15 minutos de Juankar.
+- Videoteca NEOX (página con todos los vídeos): https://claude.ai/artifact/ETtxukjmzmJ5xWiTd2jUuP
+- NEOX en YouTube: https://claude.ai/artifact/F9sTtLtmQBLVjLkFVTnZZH
+
+## Estado a 4 de diciembre de 2026
+
+Serie de TikTok "Cómo transformar tu vida de m*erda" (7 capítulos de 30 s, uno al día a las 19:30):
+
+| Cap. | Tema | Palabra clave | Estado |
+| --- | --- | --- | --- |
+| 1 | Lo que toleras (café frío) | HOY | Publicado el 30 nov |
+| 2 | El despacho (negocio) | PAZ | Publicado el 1 dic |
+| 3 | La pareja | LIBRO | Publicado el 2 dic |
+| 4 | Mi hija (15 años) | CONFÍO | Publicado el 3 dic |
+| 5 | El cliente que me arrastraba (NEOX en el coche) | ROCA | Publicado el 4 dic (2 planos) |
+| 6 | Lo bueno era para otros (NEOX en el hotel) | MEREZCO | Programado el sáb 5 dic a las 18:00 |
+| 7 | Mi decreto (salón con mujer e hija, reutiliza planos de 1, 2 y 3) | LIBRO | Programado el dom 6 dic a las 10:00. Fin de la serie. Termina anunciando El Gran Manifestador y la nueva serie |
+
+- Serie de TikTok "Mirando a lo que me merezco", 7 capítulos, palabra clave MEREZCO, 30 s. Capítulo 1 "Vivía al revés" (historia real del evento de 200 personas): terminado con avatar, 2 planos y tarjetas animadas sincronizadas palabra a palabra con la voz (regla de Juankar: lo que se lee es lo que NEOX dice, en el mismo momento). Programado en Metricool el martes 15 dic a las 14:00 (uuid 652735593803563742). Archivo tiktok/merezco_ep1_vivia_al_reves.mp4. Capítulos 2 a 7: guiones pendientes, con historias reales de Juankar. La suscripción de ElevenLabs volvió a estar activa el 14 dic (unos 585.000 créditos).
+- Formato 1 (vídeos animados de 15 s sin voz, kit neox-animaciones, contenido del libro): hechos, pero Juankar decidió el 15 dic NO publicarlos: "Mañana empiezo" (YA), "El día 25" (MIRO) y "Lo que toleras" (HOY) están como borrador en Metricool (16, 17 y 18 dic) y no se publican. Archivos en tiktok/formato1/ y fuentes en fuente/formato1/.
+- El capítulo 7 (el más visto: 49.555 de alcance y 9.211 me gusta) se republica el martes 8 dic a las 19:30 en Metricool (uuid 5937760463680127961).
+- Hay una tarea programada que cada mañana a las 8:35 revisa los comentarios de TikTok. Desde el 4 de diciembre contesta sola (Windsor, acción reply_to_comment) a los LIBRO y a las palabras clave, y deja para Juankar las preguntas, las críticas y lo delicado. Funciona en el chat original, no en uno nuevo.
+- Instagram todavía no está conectado en Metricool.
+- Personaje nuevo: VALENTINA, la mujer de NEOX. Imagen oficial `contenido-reels/neox-cuenta/valentina/valentina_oficial.png` (nodo `spJpJTA3gV6bF0tKUicE`), voz Sofía Lavanda. Detalles en la skill neox-produccion.
