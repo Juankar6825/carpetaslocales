@@ -1,0 +1,5 @@
+// node render.js carpeta [desde-hasta | a,b,c] [subfotogramas] [procesos]
+const{chromium}=require('playwright'),fs=require('fs'),path=require('path');
+(async()=>{const out=process.argv[2],a=process.argv[3]||'0-899',q=+(process.argv[4]||4),n=+(process.argv[5]||4);fs.mkdirSync(out,{recursive:true});let L;if(a.includes('-')){const[x,y]=a.split('-').map(Number);L=[...Array(y-x+1).keys()].map(i=>i+x)}else L=a.split(',').map(Number);
+const b=await chromium.launch({args:['--allow-file-access-from-files','--use-gl=angle','--use-angle=swiftshader','--enable-unsafe-swiftshader']});let j=0;
+await Promise.all([...Array(Math.min(n,L.length)).keys()].map(async()=>{const p=await b.newPage();p.on('pageerror',e=>{console.log('ERR',e.message);process.exit(1)});await p.goto('file://'+path.join(__dirname,'escena.html'));await p.evaluate(()=>window.ready);while(j<L.length){const i=L[j++];const d=await p.evaluate(([i,q])=>window.frame(i,q),[i,q]);fs.writeFileSync(`${out}/f${String(i).padStart(4,'0')}.jpg`,Buffer.from(d.split(',')[1],'base64'))}}));await b.close()})()
