@@ -1,11 +1,13 @@
 ---
 name: neox-produccion
-description: Cómo se fabrica un vídeo de NEOX de principio a fin (voz, imágenes, avatar que habla, planos en movimiento, subtítulos, música, comprobaciones y programación). Usar siempre que Juankar pida generar, montar, rehacer o programar un vídeo de NEOX, para TikTok, Instagram, Facebook o YouTube.
+description: Cómo se fabrica un vídeo de NEOX de principio a fin (voz, imágenes, avatar que habla, planos en movimiento, subtítulos, música, comprobaciones y programación). Usar siempre que Juankar pida generar, montar, rehacer o programar un vídeo de NEOX, para TikTok, Instagram, Facebook o YouTube. Los vídeos en los que sale Juankar siguen estos mismos pasos, con lo que cambia en juankar-produccion.
 ---
 
 # Producción de vídeos de NEOX
 
 Todo lo aprendido en las sesiones de noviembre y diciembre de 2026. Sigue estos pasos en orden. No improvises otro método salvo que este falle.
+
+Los vídeos en los que sale Juankar en persona siguen esta misma receta (regla suya del 26 de diciembre). Carga además `juankar-produccion`, que cuenta lo único que cambia.
 
 ## Antes de generar nada
 
@@ -25,14 +27,15 @@ Todo lo aprendido en las sesiones de noviembre y diciembre de 2026. Sigue estos 
 - Página del regalo (capítulo 1 del libro): https://neox.universiadigital.com/
 - Música de fondo y golpe de sonido: `contenido-reels/neox-cuenta/herramientas/musica_fondo.wav` y `boom.wav`.
 
-## Coste aproximado de un capítulo de 30 s con 3 planos (unos 38.000-42.000 créditos)
+## Coste de un capítulo de 30 s con avatar (lo que se cobró en "Vivía al revés", 13 y 14 de diciembre de 2026)
 
-- Voz: unos 500.
-- Imagen (gemini-3-pro-image, 9:16): 1.827 cada una. Se hacen 4: la de NEOX hablando y 3 de escenas.
-- Plano en movimiento (veo-3.1-fast-generate-001, 4 s, 720p, sin audio): 2.424 cada uno.
-- Avatar (creatify-aurora): unos 850 por segundo de vídeo, entre 24.000 y 27.000 por un vídeo de 30 s.
-- Transcripción (eleven_scribe_v1): unos 160.
-- Para ahorrar: 2 planos en vez de 3 (unos 6.000 menos).
+- Voz: 262.
+- Imagen (gemini-3-pro-image, 9:16): 914 cada una.
+- Plano en movimiento (veo-3.1-fast-generate-001, 4 s, 720p, sin audio): 1.212 cada uno.
+- Avatar (creatify-aurora): 13.574 por 31 segundos, unos 435 por segundo.
+- Transcripción (eleven_scribe_v1): 172.
+- Total con 3 imágenes y 2 planos: 19.174. Con 4 imágenes y 3 planos saldría por unos 21.300.
+- Los precios cambian: mira el coste estimado antes de generar.
 - Kling ya no está disponible en la región; usar Veo 3.1 Fast.
 
 ## Paso a paso
@@ -70,6 +73,13 @@ Todo lo aprendido en las sesiones de noviembre y diciembre de 2026. Sigue estos 
 - `./comp.sh`, luego `node renderavs.js "$PWD" stills 1 4 15 30`. Mira las imágenes de prueba (texto bien colocado, cara visible, planos bien elegidos) y después `node renderavs.js "$PWD" video`.
 - Si Juankar quiere tarjetas animadas (rótulo, pasos con checks, llamada final), usa la skill `neox-animaciones` con `fondo: "transparente"` y `./montar.sh` sobre el vídeo antes de la mezcla.
 - `python3 mezcla.py <tot> "<segundos de los golpes>"` deja `final.mp4` con música, golpes y -14 LUFS.
+
+### Si NEOX tiene que moverse o hablar con otros
+Es el formato de "Lo que no negocio" (20 de diciembre) y "Que ganen todos" (21 de diciembre). Cambia el paso 3:
+- En vez de un avatar, un plano de Veo por cada frase, con su duración exacta.
+- Los labios se sincronizan (`sync-lipsync-v3`) solo en los planos en los que NEOX habla. En los demás va su voz en off. Es la parte más cara.
+- El montaje se hace solo con las tarjetas de `neox-animaciones`, sin `data_seg.js`. El modelo a copiar es `fuente/obra_todos/planos/anim_data.js`.
+- Costó 31.700 créditos con Veo 3.1 Fast y 52.500 mezclándolo con Veo 3.1 en calidad alta. El detalle está en `fuente/navidad_prueba/PLAN.md` y `fuente/obra_todos/PLAN.md`.
 
 ### 5. Guardar, enseñar y programar
 - Copia `final.mp4` a `contenido-reels/neox-cuenta/tiktok/` (o la carpeta de la red que toque) y las fuentes a `contenido-reels/neox-cuenta/fuente/<nombre>/`. Commit y push a la rama de trabajo.

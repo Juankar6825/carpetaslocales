@@ -36,12 +36,12 @@ Pausas de la voz: 0,66-1,14 · 2,97-3,32 · 5,39-5,65 · 6,91-7,16 · 9,23-9,56 
 
 ## Cómo se hace, por orden
 
-1. `recorte.py`: saca a Juankar de su grabación (alfa.mkv y fig.mkv, en trabajo/mate/).
+1. `recorte.py`: saca a Juankar de su grabación, solo la franja en la que se le ve (1080x960 desde y=280). Se lanza en cuatro partes a la vez y después se juntan en alfa.mkv y fig.mkv, en trabajo/mate/. Para un vídeo nuevo, mejor `herramientas/juankar/juankar.py recorte`, que recorta la imagen entera.
 2. Fondos al revés: Veo siempre avanza hacia el fondo y aquí Juankar camina hacia la cámara, así que el parque tiene que alejarse. Se invierten los cuatro clips y se dejan a 25 fps, fotograma a fotograma: r_f1.mp4 a r_f4.mp4.
 3. `alinea.py`: el original lleva un rótulo pegado al principio (0-3,3 s) y otro al final (desde 39,3 s). Mide cómo se mueve el cuerpo para poner ahí la chaqueta limpia de un fotograma cercano.
 4. `compone.py plan.json <plano> salida.mp4` (con `--fotos 1.2 3.4` saca fotos de prueba): monta cada plano hablado. Deshace el fundido a negro de la chaqueta, iguala la luz con la del parque y añade el paso.
 5. `apoyo.py 1|2|3`: los tres planos sin cara. En a1 se usan un fotograma fijo y los fotogramas 30 a 88, porque en medio Veo metió un fundido.
-6. `tarjetas/`: el kit de animaciones a 25 fps con piezas nuevas: `contraste` (una frase que se tacha y la buena debajo), `nota`, `libro` (portada real en 3D), `firma`, y rótulo con foto redonda. Necesita al lado portada.jpg (libro/regalo_capitulo1) y neox_perfil.png (perfil/neox_perfil_tiktok_opcion1.png).
+6. `tarjetas/`: el kit de animaciones a 25 fps con piezas nuevas: `contraste` (una frase que se tacha y la buena debajo), `nota`, `libro` (portada real en 3D), `firma`, y rótulo con foto redonda. Necesita al lado portada.jpg (libro/regalo_capitulo1/portada_capitulo1.jpg sin el filo de la derecha y al doble de tamaño) y neox_perfil.png (perfil/neox_perfil_tiktok_opcion1.png).
 7. `mezcla_parque.sh`: su voz original, el parque, la música de NEOX bajita y dos golpes suaves. -14 LUFS.
 8. `montar.sh` y después `verifica.py`: comprueba que los labios van a tiempo comparándolos con la grabación original (tiene que salir desfase 0 en los seis planos).
 
@@ -49,3 +49,4 @@ Pausas de la voz: 0,66-1,14 · 2,97-3,32 · 5,39-5,65 · 6,91-7,16 · 9,23-9,56 
 
 - Pedirle a Juankar la grabación original, sin subtítulos ni carteles y sin el fundido negro de abajo: se ahorra el paso 3 y casi todo el 4.
 - No hay pregunta final con palabra clave porque no la dice en la grabación.
+- Desde el 26 de diciembre, los vídeos de Juankar se hacen con la receta de la skill `juankar-produccion`.

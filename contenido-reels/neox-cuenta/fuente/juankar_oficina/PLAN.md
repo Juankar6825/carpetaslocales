@@ -31,3 +31,4 @@ Parte de lo que ya hay en `../juankar_parque`: el recorte de Juankar (`recorte.p
 
 - Este método sirve para cualquier sitio: una foto ancha del lugar y la grabación de Juankar. Unos 600 créditos en vez de los 31.000 del parque.
 - No hay pregunta final con palabra clave porque no la dice en la grabación.
+- Desde el 26 de diciembre, los vídeos de Juankar se hacen con la receta de la skill `juankar-produccion`. La versión general de estos scripts está en `herramientas/juankar/`.

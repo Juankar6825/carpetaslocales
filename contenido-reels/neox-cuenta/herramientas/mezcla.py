@@ -10,5 +10,5 @@ fc=f"[0]aformat=sample_rates=44100:channel_layouts=stereo,apad=whole_dur={tot},a
 for i,t in enumerate(b):fc+=f"[{i+2}]adelay={int(t*1000)}|{int(t*1000)},volume=0.45,aformat=sample_rates=44100:channel_layouts=stereo[b{i}];"
 fc+="[v][md]"+''.join(f"[b{i}]" for i in range(len(b)))+f"amix=inputs={2+len(b)}:normalize=0,loudnorm=I=-14:TP=-1.5:LRA=11[o]"
 sp.run(['ffmpeg','-y','-loglevel','error']+ins+['-filter_complex',fc,'-map','[o]','-t',str(tot),'-ar','44100','mixn.wav'],check=True)
-sp.run(['ffmpeg','-y','-loglevel','error','-i',vid,'-i','mixn.wav','-c:v','libx264','-crf','21','-pix_fmt','yuv420p','-c:a','aac','-b:a','192k','-shortest','-movflags','+faststart',outp],check=True)
+sp.run(['ffmpeg','-y','-loglevel','error','-i',vid,'-i','mixn.wav','-map','0:v','-map','1:a','-c:v','libx264','-crf','21','-pix_fmt','yuv420p','-c:a','aac','-b:a','192k','-shortest','-movflags','+faststart',outp],check=True)
 print('ok',outp)

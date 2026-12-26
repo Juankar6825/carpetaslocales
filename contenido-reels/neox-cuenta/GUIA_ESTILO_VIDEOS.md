@@ -4,6 +4,8 @@ Resumen de cómo se han hecho los vídeos de NEOX hasta diciembre de 2026, sacad
 
 Antes de generar nada que gaste créditos, se enseña el guion a Juankar y se espera su "ok".
 
+Los vídeos en los que sale Juankar en persona se hacen con esta misma guía. Solo cambia que la cara, los gestos, los labios y la voz son los de su grabación, que no salen personajes a su lado y que su cara no se guarda en este repositorio, porque es público. El detalle está en .claude/skills/juankar-produccion.
+
 ## Formato
 
 - Vertical 9:16, 1080x1920. Sobre todo para TikTok.

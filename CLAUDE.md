@@ -27,12 +27,13 @@ Lee esto al empezar cualquier chat de este repositorio.
 - `neox-produccion`: cómo se fabrica un vídeo paso a paso, con todos los datos técnicos (voces, flujo de ElevenLabs, costes, montaje, Metricool).
 - `neox-instagram`: qué cambia al llevar a NEOX a Instagram.
 - `neox-animaciones`: animaciones de tarjetas de cristal (rótulo, tarjeta 3D, pasos con checks, llamada final). Kit en `contenido-reels/neox-cuenta/herramientas/animaciones/`. No gasta créditos.
+- `juankar-produccion`: los vídeos en los que sale Juankar en persona. Regla suya del 26 de diciembre: se hacen con las mismas skills e instrucciones que los de NEOX, para que salgan igual. Solo cambian la cara, los labios y la voz, que son los suyos de verdad. Su cara y su voz no se suben a GitHub ni a ningún servicio sin su ok.
 
 ## Dónde está cada cosa
 
 - `contenido-reels/neox-cuenta/tiktok/`: vídeos terminados de TikTok.
 - `contenido-reels/neox-cuenta/fuente/<episodio>/`: fuentes de cada vídeo (imágenes, subtítulos, plantilla y script de montaje).
-- `contenido-reels/neox-cuenta/herramientas/`: el kit de montaje reutilizable. `nuevo_episodio.sh` crea una carpeta de trabajo con todo listo.
+- `contenido-reels/neox-cuenta/herramientas/`: el kit de montaje reutilizable. `nuevo_episodio.sh` crea una carpeta de trabajo con todo listo. Para una grabación de Juankar, `juankar/nuevo_video.sh`.
 - `contenido-reels/neox-cuenta/avatar/`: voces subidas e imagen de referencia de NEOX (`neox_vertical.png`).
 - `libro/`: material del libro y el PDF del capítulo 1 de regalo.
 - `contenido-reels/youtube/`: guion del vídeo de 15 minutos de Juankar.

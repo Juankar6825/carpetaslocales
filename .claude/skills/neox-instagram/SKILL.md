@@ -5,7 +5,7 @@ description: Llevar a NEOX a Instagram (reels, carruseles, stories, textos y com
 
 # NEOX en Instagram
 
-Antes de nada, carga también las skills `viral-neox` (marca, tono, serie y ganchos) y `neox-produccion` (cómo se fabrica un vídeo). Esta skill solo añade lo que cambia en Instagram.
+Antes de nada, carga también las skills `viral-neox` (marca, tono, serie y ganchos) y `neox-produccion` (cómo se fabrica un vídeo). Esta skill solo añade lo que cambia en Instagram. Si en el vídeo sale Juankar en persona, carga también `juankar-produccion`.
 
 ## Situación al 1 de diciembre de 2026 (compruébala, puede haber cambiado)
 
