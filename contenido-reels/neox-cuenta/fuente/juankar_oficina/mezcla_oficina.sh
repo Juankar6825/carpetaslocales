@@ -1,0 +1,7 @@
+#!/bin/bash
+# sin pasos ni pájaros: voz original de Juankar + música de NEOX que se aparta cuando habla + golpe suave en la frase clave y en el libro
+set -e; cd "$(dirname "$0")"; H=/home/user/carpetaslocales/contenido-reels/neox-cuenta/herramientas; T=42.6; V=voz.wav
+ffmpeg -y -loglevel error -i $V -stream_loop -1 -i $H/musica_fondo.wav -i $H/boom.wav -i $H/boom.wav -filter_complex "[0]highpass=f=65,aformat=sample_rates=48000:channel_layouts=stereo,apad=whole_dur=$T,atrim=0:$T,asplit=2[v][sc];[1]atrim=0:$T,aformat=sample_rates=48000:channel_layouts=stereo,volume=0.15,afade=t=in:d=0.3,afade=t=out:st=41.4:d=1.2[m0];[m0][sc]sidechaincompress=threshold=0.03:ratio=6:attack=25:release=320[m];[2]adelay=19050|19050,volume=0.28,aformat=sample_rates=48000:channel_layouts=stereo[b1];[3]adelay=38980|38980,volume=0.22,aformat=sample_rates=48000:channel_layouts=stereo[b2];[v][m][b1][b2]amix=inputs=4:normalize=0:duration=first,atrim=0:$T[o]" -map "[o]" -ar 48000 cruda.wav
+J=$(ffmpeg -hide_banner -i cruda.wav -af loudnorm=I=-14:TP=-1.5:LRA=11:print_format=json -f null - 2>&1 | sed -n '/^{/,/^}/p'); g(){ echo "$J" | python3 -c "import json,sys;print(json.load(sys.stdin)['$1'])"; }
+ffmpeg -y -loglevel error -i cruda.wav -af "loudnorm=I=-14:TP=-1.5:LRA=11:measured_I=$(g input_i):measured_TP=$(g input_tp):measured_LRA=$(g input_lra):measured_thresh=$(g input_thresh):offset=$(g target_offset):linear=true" -ar 48000 mezcla.wav
+ffmpeg -hide_banner -i mezcla.wav -af loudnorm=print_format=summary -f null - 2>&1 | grep -E "Input (Integrated|True)"
