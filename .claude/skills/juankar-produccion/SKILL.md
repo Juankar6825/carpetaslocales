@@ -93,14 +93,14 @@ Todo se hace en una carpeta del scratchpad. La herramienta no deja trabajar dent
 
 ### 4. Los planos
 - Copia `ejemplo_plan.json` como `plan.json` y rellénalo:
-  - `cara`: dónde cae su cara en la grabación, [x, y, ancho]. Míralo en un fotograma.
-  - `a` y `b`: primer y último fotograma del plano (segundos por los fotogramas por segundo de `video.json`). Cada plano empieza donde acaba el anterior.
+  - `cara`: [x, y, ancho] de su cara en la grabación, en píxeles. El punto es el centro, entre los ojos y la punta de la nariz. Míralo en un fotograma.
+  - `a` y `b`: fotograma en el que empieza y en el que acaba (los segundos por los `fps` de `video.json`). El `b` no se incluye: es el `a` del plano siguiente.
   - `s0` y `s1`: tamaño al empezar y al acabar. 1 es como se grabó; lo normal es de 1,1 a 1,6.
   - `x0`, `x1`: cuánto se separa del centro. `y0`, `y1`: a qué altura cae la cara, entre 640 y 720.
   - Fondo con la foto: `cx` es el rincón (0 izquierda, 2000 derecha), `z` y `z1` el acercamiento, `mx` el desplazamiento y `hy` la altura del horizonte en la foto (0 arriba, 1 abajo). Con ventanas o columnas, `recto: true`, para que no se ondulen.
   - Fondo en movimiento: `clip` y `desde`. Plano de apoyo: `apoyo` y `desde`.
   - Luz: `gana` sube o baja rojo, verde y azul; `sol` (-1 izquierda, 1 derecha) da luz cálida del lado de la ventana; `bajo` oscurece la parte de abajo.
-- `python3 juankar.py fotos 01 1.2 2.4` y míralas. Si avisa de que falta cuerpo o se ve un corte, acércalo o céntralo.
+- `python3 juankar.py fotos 01 1.2 2.4` y míralas. Los segundos son los del vídeo entero, no los del plano. Si avisa de que falta cuerpo o se ve un corte, acércalo o céntralo.
 - `python3 juankar.py planos`, después `une` y después `verifica`. Tiene que decir "LABIOS BIEN". Si no, no sigas.
 
 ### 5. Montaje, igual que NEOX
