@@ -1,0 +1,46 @@
+EL GRAN MANIFESTADOR · EDICIÓN CON LAS HISTORIAS DE NEOX
+Cómo se actualiza el libro
+
+Regla: cada historia nueva de NEOX (vídeo o vivencia) se incorpora también al libro.
+
+1. Se añade la historia a BANCO_NEOX.md (es la única fuente de hechos de NEOX).
+2. Se elige la lección que mejor encaja y se sustituye su bloque @NEOX_VOZ por @NEOX_VIVIO <área>
+   en el archivo del módulo (m01.txt a m07.txt). Áreas: Desarrollo personal, Negocio, Hijos, Pareja.
+3. Se regenera la maqueta:
+     python3 build.py                (crea libro.html)
+     node pdf.js libro.html libro.pdf
+   y se exportan PDF, texto y Word a la carpeta libro/.
+El anexo "Las historias de NEOX en este libro" se actualiza solo.
+
+Historias ya incorporadas: ver BANCO_NEOX.md (H1 a H27).
+Área Hijos: primera historia, H23 (módulo 4, lección 3).
+
+FORMATOS DE VÍDEO DE NEOX (acordados con el autor)
+- Por defecto: vídeo de NEOX de ~1 minuto (traje, plano único, subtítulos, frases grandes,
+  3 imágenes de apoyo, cierre "Sígueme"), sin etiqueta arriba.
+- PODCAST: cuando el autor pasa la descripción de un vídeo y dice PODCAST, se hace un vídeo
+  de ~45 segundos con NEOX sentado en un escenario de podcast (sillón, micrófono, teatro negro).
+- SHORTS: vídeo de ~30 segundos con la estructura
+    1. Hook (gancho, primeros 2-3 s)
+    2. Problema
+    3. Agitación (por qué duele / qué cuesta seguir así)
+    4. Solución
+    5. CTA (llamada a la acción: seguir, comentar, guardar...)
+  Se activa cuando el autor escribe SHORTS. NEOX de pie con traje, plano único, sin imágenes
+  de apoyo; cada parte de la estructura lleva su frase grande en pantalla.
+
+REGLA DE PANTALLA (para todos los formatos, desde el vídeo 15b)
+- Se mantienen los subtítulos.
+- Frase grande de arriba (título): UNA SOLA durante todo el vídeo, fija, sin cambiar.
+
+REGLA DE AUTOCRÍTICA (decisión del autor)
+Cada vídeo se analiza sin complacer. Antes de generarlo y al entregarlo se señala siempre al menos un fallo o algo a mejorar (gancho, claridad para un desconocido, ritmo, texto en pantalla con el móvil en silencio, llamada a comentar, duración) y se aplica en el siguiente. Los datos reales de TikTok (Windsor) mandan sobre las suposiciones.
+Aprendido del vídeo 1 de TikTok: el 64 % se iba antes del segundo 2. Gancho en el segundo 0, título que entienda un desconocido, nada de presentaciones, 20-25 s, pedir el comentario en voz alta.
+
+HASHTAGS FIJOS DE NEOX EN TIKTOK (decisión del autor)
+Usar siempre estos cinco, en este orden, en todas las publicaciones: #manifestacion #desarrollopersonal #espiritualidad #leydeatraccion #crecimientopersonal
+
+FORMATO TIKTOK ACTUAL (decisión del autor, 22-11-2026)
+- Duración por defecto: 15 segundos.
+- NEOX siempre en pantalla haciendo algo cotidiano (fregar, desayunar en un bar...). La enseñanza sale de lo cotidiano.
+- Las escenas sin NEOX (casos como Laura, imágenes de recurso) han tenido menos tirón: no usarlas como formato principal.

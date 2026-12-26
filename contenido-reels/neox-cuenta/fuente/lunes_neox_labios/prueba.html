@@ -1,0 +1,4 @@
+<!doctype html><meta charset=utf8><script src=rig.js></script><script src=datos.js></script><script src=neox.js></script><body style="margin:0;background:#222"><script>
+window.ready=Neox.crea().then(n=>{window.nx=n;return 1});
+window.hoja=(L,w,h,cols,v)=>{const C=document.createElement('canvas');C.width=w*cols;C.height=h*Math.ceil(L.length/cols);const c=C.getContext('2d');c.fillStyle='#24304f';c.fillRect(0,0,C.width,C.height);L.forEach(([t,o,vv],i)=>{nx.pose(typeof o==="number"?estado(o):o);nx.pinta({...v,...(vv||{})});const X=i%cols*w,Y=Math.floor(i/cols)*h;c.save();c.beginPath();c.rect(X,Y,w,h);c.clip();c.drawImage(nx.cv,X,Y);c.restore();c.fillStyle='#fff';c.font='22px sans-serif';c.fillText(t,X+8,Y+24)});return C.toDataURL('image/png')};
+</script>
