@@ -1,7 +1,7 @@
 # Juankar pasea por un parque (26 dic 2026)
 
 Encargo: convertir el vídeo de presentación de Juankar (42,6 s, él hablando a cámara en modo selfi) al estilo de NEOX, paseando por un parque, conservando su imagen y su voz.
-Estado: plan hecho y recorte probado. NO generado, pendiente del ok de Juankar.
+Estado: HECHO y enviado a Juankar por el chat el 26 dic (42,6 s). No publicado ni programado: falta su ok. El vídeo terminado tampoco se guarda aquí, por lo mismo.
 
 El vídeo original no se guarda aquí porque este repositorio es público y sale su cara y su voz reales.
 
@@ -28,8 +28,24 @@ El vídeo original no se guarda aquí porque este repositorio es público y sale
 
 Pausas de la voz: 0,66-1,14 · 2,97-3,32 · 5,39-5,65 · 6,91-7,16 · 9,23-9,56 · 11,88-12,37 · 13,92-14,26 · 15,97-16,30 · 16,81-17,22 · 18,76-19,10 · 20,83-21,23 · 21,70-22,11 · 24,77-25,05 · 26,92-27,15 · 28,94-29,12 · 31,22-31,37 · 32,60-33,01 · 37,06-37,25 · 38,44-38,65 · 39,36-39,61 · 40,62-40,83.
 
-## Coste calculado (ElevenLabs)
+## Coste real (ElevenLabs): 31.553 créditos
 
-- 4 fondos de 8 s con veo-3.1-fast a 1080p: 19.392. 3 apoyos de 4 s: 7.272. 7 imágenes de partida (gemini-3-pro-image, hasta 914): 6.398. Total: unos 33.000. Quedaban 418.319.
-- Alternativas miradas (por segundo de vídeo): kling-o3-edit 967, kling-4-edit 1.623, runway-aleph2 1.612, omnihuman-1.5 921, eleven_lipsync_v1 317 (sync-lipsync-v3 costó unos 806).
-- Los cálculos dejaron en el flujo ku0GsXl9tfwwRayFHPVY unas cajas sin ejecutar; no cuestan nada.
+- 7 imágenes de partida (gemini-3-pro-image): 6.093. 4 fondos de 6 a 8 s y 3 apoyos de 4 s (veo-3.1-fast, 1080p, sin sonido): 25.452. Sonido del parque (eleven_text_to_sound_v3): 8.
+- Todo está en el flujo ku0GsXl9tfwwRayFHPVY. Los clips no se guardan aquí por peso; se vuelven a descargar gratis de sus nodos:
+  f1 YBA0jOlKuzfAAK4No57t, f2 lQfWpxCww8CTSfY6JceX, f3 w7qTLpynHlEb3eo7oYOs, f4 iCLYJuDFmggE1PUHPZzg, a1 Vp3tAEXPfyJHLNLXrqJp, a2 f79wnmzeP42P7PwhAlOB, a3 jozIHdy5KWMXyVH32RAr.
+
+## Cómo se hace, por orden
+
+1. `recorte.py`: saca a Juankar de su grabación (alfa.mkv y fig.mkv, en trabajo/mate/).
+2. Fondos al revés: Veo siempre avanza hacia el fondo y aquí Juankar camina hacia la cámara, así que el parque tiene que alejarse. Se invierten los cuatro clips y se dejan a 25 fps, fotograma a fotograma: r_f1.mp4 a r_f4.mp4.
+3. `alinea.py`: el original lleva un rótulo pegado al principio (0-3,3 s) y otro al final (desde 39,3 s). Mide cómo se mueve el cuerpo para poner ahí la chaqueta limpia de un fotograma cercano.
+4. `compone.py plan.json <plano> salida.mp4` (con `--fotos 1.2 3.4` saca fotos de prueba): monta cada plano hablado. Deshace el fundido a negro de la chaqueta, iguala la luz con la del parque y añade el paso.
+5. `apoyo.py 1|2|3`: los tres planos sin cara. En a1 se usan un fotograma fijo y los fotogramas 30 a 88, porque en medio Veo metió un fundido.
+6. `tarjetas/`: el kit de animaciones a 25 fps con piezas nuevas: `contraste` (una frase que se tacha y la buena debajo), `nota`, `libro` (portada real en 3D), `firma`, y rótulo con foto redonda. Necesita al lado portada.jpg (libro/regalo_capitulo1) y neox_perfil.png (perfil/neox_perfil_tiktok_opcion1.png).
+7. `mezcla_parque.sh`: su voz original, el parque, la música de NEOX bajita y dos golpes suaves. -14 LUFS.
+8. `montar.sh` y después `verifica.py`: comprueba que los labios van a tiempo comparándolos con la grabación original (tiene que salir desfase 0 en los seis planos).
+
+## Para la próxima
+
+- Pedirle a Juankar la grabación original, sin subtítulos ni carteles y sin el fundido negro de abajo: se ahorra el paso 3 y casi todo el 4.
+- No hay pregunta final con palabra clave porque no la dice en la grabación.
