@@ -1,0 +1,9 @@
+{
+  "name": "neox-herramientas",
+  "private": true,
+  "dependencies": {
+    "@fontsource/anton": "^5.3.0",
+    "@fontsource/cinzel": "^5.3.0",
+    "@fontsource/oswald": "^5.3.0"
+  }
+}
